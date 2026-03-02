@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div class="container-calculadora">
+        <input type="text" disabled id="display">
+        <div class="box-buttons">
+            <button onclick="insertToDisplay('7')" class="button-color">7</button>
+            <button onclick="insertToDisplay('8')" class="button-color">8</button>
+            <button onclick="insertToDisplay('9')" class="button-color">9</button>
+            <button onclick="insertToDisplay('/')" class="button-color2">÷</button>
+
+            <button onclick="insertToDisplay('4')" class="button-color">4</button>
+            <button onclick="insertToDisplay('5')" class="button-color">5</button>
+            <button onclick="insertToDisplay('6')" class="button-color">6</button>
+            <button onclick="insertToDisplay('*')" class="button-color2">x</button>
+
+            <button onclick="insertToDisplay('1')" class="button-color">1</button>
+            <button onclick="insertToDisplay('2')" class="button-color">2</button>
+            <button onclick="insertToDisplay('3')" class="button-color">3</button>
+            <button onclick="insertToDisplay('-')" class="button-color2">-</button>
+
+            <button onclick="insertToDisplay('0')" class="button-color">0</button>
+            <button onclick="insertToDisplay('.')" class="button-color">.</button>
+            <button onclick="result()" class="button-color2">=</button>
+            <button onclick="insertToDisplay('+')" class="button-color2">+</button>
+            <button onclick="squareRoot('√')" class="button-color2">√</button>
+            <button onclick="clean()" class="button-color2">C</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
